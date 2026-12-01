@@ -1,0 +1,11 @@
+{
+  "name": "שלט הלוח",
+  "short_name": "שלט הלוח",
+  "lang": "he",
+  "dir": "rtl",
+  "display": "standalone",
+  "start_url": "./",
+  "background_color": "#fafafa",
+  "theme_color": "#fafafa",
+  "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
